@@ -35,7 +35,7 @@ Toolbox, Deep Learning Toolbox, or Statistics and Machine Learning Toolbox.
 ### Option A — clone with Git
 
 ```bash
-git clone https://github.com/<your-username>/ecg-arrhythmia-matlab.git
+git clone https://github.com/Negimadan703/ecg-arrhythmia-matlab.git
 cd ecg-arrhythmia-matlab
 ```
 

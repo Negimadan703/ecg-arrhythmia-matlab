@@ -12,7 +12,7 @@
 - [x] Diagrams and result figures included
 - [x] Original submission archived with attribution notice
 - [x] Code runs on a clean MATLAB install with Signal Processing Toolbox (verified R2025b)
-- [ ] Replace placeholders: guide name, GitHub username in README clone URL, contributor roles
+- [ ] Replace placeholders: guide name, contributor roles
 - [ ] Add the original ECG record (or document its public source) and re-run results
 - [ ] Add annotated ground truth and compute Se/PPV/F1
 - [ ] (Optional) add CI via MATLAB GitHub Actions for the test script
