@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as described below."
+type: software
+title: "Arrhythmia Detection and Classification using ECG with Machine Learning (MATLAB)"
+abstract: "MATLAB pipeline for single-lead ECG preprocessing, R-peak detection, RR-interval calculation and heart-rate estimation. Machine-learning classification is documented as future work and is not implemented."
+authors:
+  - family-names: Bahuguna
+    given-names: Priyanshu
+    affiliation: "Department of Electronics & Communication Engineering, Graphic Era (Deemed to be University), Dehradun"
+  - family-names: Singh
+    given-names: Madan
+    affiliation: "Department of Electronics & Communication Engineering, Graphic Era (Deemed to be University), Dehradun"
+year: 2026
+license: MIT
+keywords:
+  - ECG
+  - arrhythmia
+  - R-peak detection
+  - heart rate
+  - MATLAB
+  - biomedical signal processing
